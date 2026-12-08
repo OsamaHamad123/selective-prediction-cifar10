@@ -1,0 +1,16 @@
+{"epoch": 1, "train_loss": 1.4731326871024237, "train_acc": 0.4602, "val_acc": 0.4748, "seconds": 207.6}
+{"epoch": 2, "train_loss": 1.0219185664282904, "train_acc": 0.6351555555555556, "val_acc": 0.648, "seconds": 204.0}
+{"epoch": 3, "train_loss": 0.835703222963545, "train_acc": 0.7066666666666667, "val_acc": 0.6224, "seconds": 204.0}
+{"epoch": 4, "train_loss": 0.7156187242719863, "train_acc": 0.7508888888888889, "val_acc": 0.7482, "seconds": 204.5}
+{"epoch": 5, "train_loss": 0.6326959375805326, "train_acc": 0.7820444444444444, "val_acc": 0.7928, "seconds": 204.2}
+{"epoch": 6, "train_loss": 0.5605564302974277, "train_acc": 0.8087111111111112, "val_acc": 0.7634, "seconds": 203.7}
+{"epoch": 7, "train_loss": 0.5183785887612237, "train_acc": 0.8225555555555556, "val_acc": 0.7632, "seconds": 203.6}
+{"epoch": 8, "train_loss": 0.46717028395864696, "train_acc": 0.8403111111111111, "val_acc": 0.7656, "seconds": 204.7}
+{"epoch": 9, "train_loss": 0.42581046377287973, "train_acc": 0.8546666666666667, "val_acc": 0.826, "seconds": 202.0}
+{"epoch": 10, "train_loss": 0.3968914227220747, "train_acc": 0.8631777777777778, "val_acc": 0.827, "seconds": 203.1}
+{"epoch": 11, "train_loss": 0.3572463859717051, "train_acc": 0.8787111111111111, "val_acc": 0.8512, "seconds": 204.4}
+{"epoch": 12, "train_loss": 0.3166739076428943, "train_acc": 0.8916666666666667, "val_acc": 0.8716, "seconds": 203.2}
+{"epoch": 13, "train_loss": 0.27218819538752237, "train_acc": 0.9080444444444444, "val_acc": 0.882, "seconds": 204.6}
+{"epoch": 14, "train_loss": 0.22815752691162958, "train_acc": 0.9228666666666666, "val_acc": 0.8906, "seconds": 202.6}
+{"epoch": 15, "train_loss": 0.19903199674420888, "train_acc": 0.9333333333333333, "val_acc": 0.895, "seconds": 204.4}
+saved C:\Users\OsamaHamad\research\selective-prediction-cifar10\results\logits.npz
